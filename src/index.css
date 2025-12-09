@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #000000;
+  --color-secondary: #FFD700;
+  --color-accent: #FDB913;
+  --color-background: #FFFFFF;
+  --color-text: #1a1a1a;
+  --color-text-light: #6b7280;
+}
+
+[data-theme="blue-gold"] {
+  --color-primary: #1e3a8a;
+  --color-secondary: #f59e0b;
+  --color-accent: #3b82f6;
+  --color-background: #FFFFFF;
+  --color-text: #1a1a1a;
+  --color-text-light: #6b7280;
+}
+
+[data-theme="emerald-navy"] {
+  --color-primary: #064e3b;
+  --color-secondary: #10b981;
+  --color-accent: #1e40af;
+  --color-background: #FFFFFF;
+  --color-text: #1a1a1a;
+  --color-text-light: #6b7280;
+}
+
+[data-theme="burgundy-gold"] {
+  --color-primary: #7f1d1d;
+  --color-secondary: #fbbf24;
+  --color-accent: #dc2626;
+  --color-background: #FFFFFF;
+  --color-text: #1a1a1a;
+  --color-text-light: #6b7280;
+}
+
+[data-theme="slate-coral"] {
+  --color-primary: #334155;      /* Slate Gray */
+  --color-secondary: #fb923c;    /* Coral Orange */
+  --color-accent: #0ea5e9;       /* Sky Blue */
+  --color-background: #FFFFFF;
+  --color-text: #1a1a1a;
+}
+
+[data-theme="charcoal-teal"] {
+  --color-primary: #1f2937;      /* Charcoal */
+  --color-secondary: #14b8a6;    /* Teal */
+  --color-accent: #06b6d4;       /* Cyan */
+  --color-background: #FFFFFF;
+  --color-text: #1a1a1a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,93 @@
+'use client';
+import arrow from './media/arrow.svg';
+import pilot from './media/trust_pilot.png';
+import { useState } from 'react';
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faCircleCheck } from "@fortawesome/free-solid-svg-icons";
+import '../styles.css';
+
+export default function Example() {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isMobile, setIsMobile] = useState(window.innerWidth < 768);
+
+  return (
+    <div className={`bg-neutral-900 h-full ${!isMobile ? 'mt-0' : 'mt-0'}`}>
+	<div className="flex flex-col justify-between">
+		  <div className="text-center mt-[250px] w-auto">
+  <span className="simple-button inline-block py-2 px-3 border-t-[0.2rem] border-b-[0.2rem] border-neutral-700 text-white font-[500]">
+    HI, WE ARE&nbsp;
+    <a
+      href="https://www.webcrafterz.com/"
+      className="transition-all hover:text-[#ed4618]"
+    >
+      WEB CRAFTERZ
+    </a>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 24 24"
+      strokeWidth={1.5}
+      stroke="currentColor"
+      className="w-6 h-6 ml-3 inline-block"
+    >
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="m8.25 4.5 7.5 7.5-7.5 7.5"
+      />
+    </svg>
+  </span>
+</div>
+
+      <div className="flex flex-row items-center justify-between">
+        {/* Left Arrow */}
+          <div className="flex-grow flex flex-col text-start px-4 mt-[20px]">
+            <div className="text-start">
+              <h1 className="text-[40px] mt-[3rem] w-[30%] mobile-screen:text-[36px] font-[900] text-[#fff] mobile-screen:ml-5 sm:w-[950px]">
+		  Empowering Businesses To&nbsp;<br />
+		  <span className="font-[900] text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-orange-500 to-red-500 bg-[length:200%_200%] animate-gradient">
+			Thrive Online
+		  </span>
+		</h1>
+
+              <h4 className="italic-statement text-white italic mb-6">
+                We Create a Website That Drives Results!
+              </h4>
+            </div>
+          </div>
+		   <img
+          src={arrow}
+          alt="Arrow Left"
+          className="mt-[-310px] arrow-left w-auto h-auto"
+        />
+        </div>
+
+{/* Right Arrow */}
+<div className="flex items-center justify-center flex-col mt-6">
+  <a
+    href="/contact-us"
+    className="smexy-button text-white font-extrabold py-3 px-6 rounded-full mt-5"
+    style={{
+      background: 'linear-gradient(90deg, #ff0000, #ed4618, #ff6a00, #ff0000)',
+      backgroundSize: '200% 200%',
+      animation: 'gradientMove 2s linear infinite',
+    }}
+  >
+    GET YOUR SITE DONE WITH US
+  </a>
+  <img src={pilot} className="trustpilot w-[330px] h-[150px] mt-10 mb-3" />
+  <span className="rate-heading font-extrabold text-white">
+    Rated 4.8/5 By Our Thrilled Clients
+  </span>
+</div>
+
+
+      {/* Bottom Arrow */}
+      <img
+        src={arrow}
+        alt="Arrow Bottom"
+        className="arrow-bottom w-auto h-auto mt-10 rotate-180 rotate-horizontal"
+      />
+    </div>
+  );
+}

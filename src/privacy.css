@@ -1,0 +1,74 @@
+/* Title styling */
+.privacy-modal h1 {
+	font-weight: 100;
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.privacy-modal p {
+	font-weight: 100;
+    color: #fff;
+}
+
+.privacy-modal ul li {
+	font-weight: 100;
+    color: #fff;
+	margin-bottom: 10px;
+}
+
+.privacy-modal h1 {
+    font-size: 2em;
+    font-weight: 100;
+    margin-bottom: 10px; 
+	line-height: normal;
+    color: #fff;
+}
+
+/* Date and paragraph styling */
+.privacy-modal h2 {
+    font-size: 1.7em;
+    font-weight: 100;
+    margin-bottom: 20px;
+    margin-top: 20px;
+	line-height: normal;
+    color: #fff;
+}
+
+/* Subheading styles */
+.privacy-modal h3, .privacy-modal h4 {
+    font-size: 1.5em;
+    font-weight: 100;
+    margin-top: 20px;
+    margin-bottom: 10px;
+	line-height: normal;
+    color: #fff;
+}
+
+/* List styling */
+.privacy-modal ul {
+	font-weight: 100;
+    list-style-type: disc;
+    margin-left: 20px;
+	margin-top: 10px;
+}
+
+/* Strong text in paragraphs */
+.privacy-modal strong {
+    font-weight: 100;
+}
+
+/* External links styling */
+.privacy-modal a {
+    color: #fff;
+    text-decoration: none;
+	font-weight: 100;
+}
+
+.privacy-modal a:hover {
+    text-decoration: underline;
+}
+
+.hehe {
+    z-index: 1001; /* Ensure modal is above footer */
+}
